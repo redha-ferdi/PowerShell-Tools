@@ -1,0 +1,13 @@
+{
+  "now": "2026-01-15T12:00:00",
+  "disks": [
+    {"drive":"C:","sizeBytes":107374182400,"freeBytes":32212254720},
+    {"drive":"D:","sizeBytes":107374182400,"freeBytes":8589934592}
+  ],
+  "accounts": [
+    {"account":"demo.active","enabled":true,"lastLogon":"2026-01-10T12:00:00","created":"2025-01-01T12:00:00","passwordNeverExpires":false},
+    {"account":"demo.review","enabled":true,"lastLogon":"2025-09-01T12:00:00","created":"2025-01-01T12:00:00","passwordNeverExpires":true},
+    {"account":"demo.new","enabled":true,"lastLogon":null,"created":"2026-01-10T12:00:00","passwordNeverExpires":false},
+    {"account":"demo.disabled","enabled":false,"lastLogon":null,"created":"2025-01-01T12:00:00","passwordNeverExpires":false}
+  ]
+}
