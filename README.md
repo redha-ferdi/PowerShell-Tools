@@ -1,5 +1,11 @@
 # PowerShell Tools | Redha Ferdi
 
+<!-- pinkred:identity:start -->
+**pinkred PowerShell & Windows Lab — Redha Ferdi**
+
+*Infrastructure Windows · Automatisation, Active Directory et sécurité*
+<!-- pinkred:identity:end -->
+
 Windows Server • Active Directory • Automatisation • BUILD & RUN • Reporting
 
 Ce dépôt illustre des méthodes d'administration et d'automatisation inspirées de mon expérience de plus de 20 ans en infrastructures IT, systèmes, réseaux et exploitation critique.
@@ -58,6 +64,8 @@ Un workflow GitHub Actions contrôle la syntaxe et exécute les tests hors ligne
 Projet personnel de démonstration technique, développé dans le cadre de ma veille technologique et de ma démarche d'amélioration continue. Les scénarios sont documentés et validés dans un environnement de laboratoire contrôlé.
 
 La validation porte exclusivement sur les scénarios explicitement testés ; les limites, prérequis et éléments non testés restent indiqués dans la documentation.
+
+**Redha Ferdi — Infrastructure & Operations / IT Architecture / Cybersecurity**
 
 **Redha Ferdi | pinkred**
 <!-- pinkred:signature:end -->
